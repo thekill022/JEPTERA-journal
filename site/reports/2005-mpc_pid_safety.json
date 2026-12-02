@@ -1,0 +1,887 @@
+{
+  "status": "landed",
+  "scene": "training_gym",
+  "seed": 2005,
+  "arm": "mpc_pid_safety",
+  "config": {
+    "schema_version": 1,
+    "robot": {
+      "radius_m": 0.15,
+      "safety_margin_m": 0.1
+    },
+    "limits": {
+      "max_speed_mps": 5.0,
+      "max_vertical_speed_mps": 1.0,
+      "max_acceleration_mps2": 2.0,
+      "min_z_m": 0.05,
+      "max_z_m": 40.0
+    },
+    "control": {
+      "frequency_hz": 30,
+      "solver_budget_s": 0.2,
+      "velocity_response_rate_per_s": [
+        7.407407407407407,
+        7.407407407407407,
+        18.51851851851852
+      ]
+    },
+    "velocity": {
+      "input": {
+        "frame": "world",
+        "axes": [
+          "x",
+          "y",
+          "z"
+        ],
+        "scale_to_mps": 1.0
+      },
+      "output": {
+        "frame": "world",
+        "axes": [
+          "x",
+          "y",
+          "z"
+        ],
+        "scale_to_mps": 1.0,
+        "encoding": "direction_speed"
+      }
+    },
+    "goal": {
+      "position_tolerance_m": 0.5,
+      "speed_tolerance_mps": 0.5
+    }
+  },
+  "steps": 10831,
+  "max_steps": 12000,
+  "mission_phase": "landed",
+  "goal_reached": true,
+  "collision": false,
+  "truncation_reason": null,
+  "gates": [
+    {
+      "y": -10,
+      "side": "deadend_exit",
+      "direction": -1,
+      "x": -27.31035839881299,
+      "passed": true
+    },
+    {
+      "y": 67,
+      "side": "slalom_right",
+      "direction": 1,
+      "x": -7.962080642651651,
+      "passed": true
+    },
+    {
+      "y": 133,
+      "side": "slalom_left",
+      "direction": 1,
+      "x": -27.504449445561907,
+      "passed": true
+    },
+    {
+      "y": 203,
+      "side": "hairpin_out",
+      "direction": 1,
+      "x": -4.557395281806608,
+      "passed": true
+    },
+    {
+      "y": 203,
+      "side": "hairpin_return",
+      "direction": -1,
+      "x": 11.952950966615052,
+      "passed": true
+    }
+  ],
+  "crossings": {
+    "obstacle_count": 8,
+    "minimum_clearance_m": 1.1075475090360902,
+    "navigation_minimum_clearance_m": 1.1075475090360902,
+    "encountered_obstacles": 6,
+    "all_encountered": false,
+    "obstacles": [
+      {
+        "obstacle_id": 1,
+        "protocol": {
+          "position": [
+            -12.105843068128689,
+            36.0,
+            22.5
+          ],
+          "half_extents": [
+            1.2,
+            1.2,
+            22.5
+          ],
+          "x_bounds": [
+            -48.0,
+            -4.0
+          ],
+          "speed_mps": 2.008133227924416,
+          "activation": "navigation",
+          "motion_profile": {
+            "split": "train",
+            "profile": "cross_x_01",
+            "seed": 202610281,
+            "motion_family": "cross_x",
+            "initial_xy": [
+              -12.105843068128689,
+              36.0
+            ],
+            "speed_mps": 2.008133227924416,
+            "angle": 0.0,
+            "period": 3.3823990142867513,
+            "phase": 0.022475225048685484,
+            "turn_rate": -0.44688387671569724,
+            "schedule_angles": [
+              1.5649295694799348,
+              2.4363419207662527,
+              -2.8425958863683216,
+              -2.636747595851883,
+              -0.3491180617971046,
+              0.4546366360702733,
+              -2.3257447799151163,
+              -0.7641106971361475
+            ],
+            "schedule_speeds": [
+              0.8291984753109696,
+              0.862798819645322,
+              0.9536803586369582,
+              0.8706968587135258,
+              0.5139166192549081,
+              0.6261531551184103,
+              0.6585860474378221,
+              0.9157347169486463
+            ],
+            "ego": {
+              "phase": [
+                0.8362936397503153,
+                5.815993388020137,
+                1.1103866102776436
+              ],
+              "amplitude": [
+                4.217951900014775,
+                0.3337442096242785,
+                0.6712086913516134
+              ],
+              "frequency": [
+                0.683129622210766,
+                0.4905021501339008,
+                0.5298877156145195
+              ],
+              "speed_mps": 2.073753275899229
+            },
+            "bounds": [
+              [
+                -48.0,
+                32.0
+              ],
+              [
+                -4.0,
+                40.0
+              ]
+            ]
+          },
+          "activation_radius_m": 18.0
+        },
+        "activation_context": null,
+        "sample_hz": 30,
+        "activation_step": 1441,
+        "minimum_clearance_m": 3.251519134314012,
+        "navigation_minimum_clearance_m": 3.251519134314012,
+        "encounter_samples": 251,
+        "interaction_observed": true,
+        "crossing_events": [],
+        "limitations": [
+          "Surface clearance is sampled at control steps; collision outcomes are in report.json.",
+          "Obstacle pose and velocity are used for physics, display and evaluation; planner input remains LiDAR."
+        ]
+      },
+      {
+        "obstacle_id": 2,
+        "protocol": {
+          "position": [
+            -5.978664037273729,
+            58.0,
+            22.5
+          ],
+          "half_extents": [
+            1.2,
+            1.2,
+            22.5
+          ],
+          "x_bounds": [
+            -48.0,
+            -4.0
+          ],
+          "speed_mps": 1.5584365259194433,
+          "activation": "navigation",
+          "motion_profile": {
+            "split": "train",
+            "profile": "cross_y_00",
+            "seed": 202610290,
+            "motion_family": "cross_y",
+            "initial_xy": [
+              -5.978664037273729,
+              58.0
+            ],
+            "speed_mps": 1.5584365259194433,
+            "angle": -1.5707963267948966,
+            "period": 4.925885151832786,
+            "phase": 2.2335753303528603,
+            "turn_rate": -0.532336799569434,
+            "schedule_angles": [
+              -2.539169732674236,
+              -1.5118540843919803,
+              -2.789950765574252,
+              1.0333960302878522,
+              1.739085321178646,
+              -1.2343946384622406,
+              -2.610625736327242,
+              1.4314851864874583
+            ],
+            "schedule_speeds": [
+              0.5566202147007453,
+              0.9077460256931329,
+              0.9560244478548173,
+              0.524298459241025,
+              0.4125860576970204,
+              0.8771770794909421,
+              0.846089495448272,
+              0.5387134569258338
+            ],
+            "ego": {
+              "phase": [
+                1.221667081526406,
+                0.20164240682941478,
+                4.916541257619484
+              ],
+              "amplitude": [
+                3.440553106425832,
+                0.4002871059952421,
+                0.6714614199307862
+              ],
+              "frequency": [
+                0.6478818546009952,
+                0.21966146105844667,
+                0.5382161431777538
+              ],
+              "speed_mps": 2.9081800571213616
+            },
+            "bounds": [
+              [
+                -48.0,
+                54.0
+              ],
+              [
+                -4.0,
+                62.0
+              ]
+            ]
+          },
+          "activation_radius_m": 18.0
+        },
+        "activation_context": null,
+        "sample_hz": 30,
+        "activation_step": 1776,
+        "minimum_clearance_m": 1.1075475090360902,
+        "navigation_minimum_clearance_m": 1.1075475090360902,
+        "encounter_samples": 258,
+        "interaction_observed": true,
+        "crossing_events": [],
+        "limitations": [
+          "Surface clearance is sampled at control steps; collision outcomes are in report.json.",
+          "Obstacle pose and velocity are used for physics, display and evaluation; planner input remains LiDAR."
+        ]
+      },
+      {
+        "obstacle_id": 3,
+        "protocol": {
+          "position": [
+            -11.920050349956096,
+            80.0,
+            22.5
+          ],
+          "half_extents": [
+            1.2,
+            1.2,
+            22.5
+          ],
+          "x_bounds": [
+            -48.0,
+            -4.0
+          ],
+          "speed_mps": 1.399839201118417,
+          "activation": "navigation",
+          "motion_profile": {
+            "split": "train",
+            "profile": "diagonal_00",
+            "seed": 202610300,
+            "motion_family": "diagonal",
+            "initial_xy": [
+              -11.920050349956096,
+              80.0
+            ],
+            "speed_mps": 1.399839201118417,
+            "angle": 0.7853981633974483,
+            "period": 2.8222056088306684,
+            "phase": 5.400573205410904,
+            "turn_rate": 0.5487085609209749,
+            "schedule_angles": [
+              -0.1661548662401404,
+              1.5147652641922877,
+              1.9117058157338376,
+              2.047117390800895,
+              0.6822950646810271,
+              -2.3513810360842573,
+              -1.8264638684563115,
+              -0.6683572167272023
+            ],
+            "schedule_speeds": [
+              0.698776662167506,
+              0.3189382242958751,
+              0.9385325089055936,
+              0.9638681217018582,
+              0.7845208783976189,
+              0.5912995037389832,
+              0.37282089100666127,
+              0.6510920230575327
+            ],
+            "ego": {
+              "phase": [
+                5.187977036957455,
+                3.308427829453167,
+                5.531532074634964
+              ],
+              "amplitude": [
+                5.869651595326608,
+                0.49266964418524106,
+                0.4231004180111113
+              ],
+              "frequency": [
+                0.6654225929340558,
+                0.37608150406393087,
+                0.5846847532998394
+              ],
+              "speed_mps": 1.062154298330277
+            },
+            "bounds": [
+              [
+                -48.0,
+                76.0
+              ],
+              [
+                -4.0,
+                84.0
+              ]
+            ]
+          },
+          "activation_radius_m": 18.0
+        },
+        "activation_context": null,
+        "sample_hz": 30,
+        "activation_step": 2164,
+        "minimum_clearance_m": 1.7648958519126077,
+        "navigation_minimum_clearance_m": 1.7648958519126077,
+        "encounter_samples": 235,
+        "interaction_observed": true,
+        "crossing_events": [],
+        "limitations": [
+          "Surface clearance is sampled at control steps; collision outcomes are in report.json.",
+          "Obstacle pose and velocity are used for physics, display and evaluation; planner input remains LiDAR."
+        ]
+      },
+      {
+        "obstacle_id": 4,
+        "protocol": {
+          "position": [
+            -12.281469079019287,
+            102.0,
+            22.5
+          ],
+          "half_extents": [
+            1.2,
+            1.2,
+            22.5
+          ],
+          "x_bounds": [
+            -48.0,
+            -4.0
+          ],
+          "speed_mps": 0.5994304021585632,
+          "activation": "navigation",
+          "motion_profile": {
+            "split": "train",
+            "profile": "accelerate_02",
+            "seed": 202610312,
+            "motion_family": "accelerate",
+            "initial_xy": [
+              -12.281469079019287,
+              102.0
+            ],
+            "speed_mps": 0.5994304021585632,
+            "angle": -2.305717187109143,
+            "period": 5.4341387863212525,
+            "phase": 4.564086159372784,
+            "turn_rate": -0.3595109618420484,
+            "schedule_angles": [
+              1.1470605702305257,
+              -3.006383677229026,
+              0.5582435782469437,
+              1.2248615548078363,
+              2.7859964774051513,
+              2.969972492571211,
+              1.8797456432046777,
+              2.044125188008384
+            ],
+            "schedule_speeds": [
+              0.6503775707531758,
+              0.555661494963495,
+              0.8549968657436325,
+              0.7176202861623081,
+              0.575735687292111,
+              0.9595150815882763,
+              0.38212090110352936,
+              0.295824277031811
+            ],
+            "ego": {
+              "phase": [
+                3.862248105507786,
+                0.7975805024363819,
+                0.8991010988175585
+              ],
+              "amplitude": [
+                3.1859842568455417,
+                0.9570902752623385,
+                0.24319161397483516
+              ],
+              "frequency": [
+                0.438991469219147,
+                0.22263116975760602,
+                0.59167652326475
+              ],
+              "speed_mps": 3.1665461700023263
+            },
+            "bounds": [
+              [
+                -48.0,
+                98.0
+              ],
+              [
+                -4.0,
+                106.0
+              ]
+            ]
+          },
+          "activation_radius_m": 18.0
+        },
+        "activation_context": null,
+        "sample_hz": 30,
+        "activation_step": 2582,
+        "minimum_clearance_m": 4.629377948737801,
+        "navigation_minimum_clearance_m": 4.629377948737801,
+        "encounter_samples": 0,
+        "interaction_observed": false,
+        "crossing_events": [],
+        "limitations": [
+          "Surface clearance is sampled at control steps; collision outcomes are in report.json.",
+          "Obstacle pose and velocity are used for physics, display and evaluation; planner input remains LiDAR."
+        ]
+      },
+      {
+        "obstacle_id": 5,
+        "protocol": {
+          "position": [
+            -11.854630327637295,
+            124.0,
+            22.5
+          ],
+          "half_extents": [
+            1.2,
+            1.2,
+            22.5
+          ],
+          "x_bounds": [
+            -48.0,
+            -4.0
+          ],
+          "speed_mps": 2.5996598951352703,
+          "activation": "navigation",
+          "motion_profile": {
+            "split": "train",
+            "profile": "stop_go_02",
+            "seed": 202610322,
+            "motion_family": "stop_go",
+            "initial_xy": [
+              -11.854630327637295,
+              124.0
+            ],
+            "speed_mps": 2.5996598951352703,
+            "angle": 2.461066129390386,
+            "period": 3.3455143999889434,
+            "phase": 1.647863873010828,
+            "turn_rate": 0.4130112734854624,
+            "schedule_angles": [
+              2.0692653737492597,
+              -0.9841745516740179,
+              -1.2468086985899207,
+              1.7416377142388033,
+              -2.159602674896549,
+              -2.8069369160837137,
+              1.6012887066927728,
+              3.0488252106955613
+            ],
+            "schedule_speeds": [
+              0.6432952195267718,
+              0.27611489023403235,
+              0.42384124684330315,
+              0.28178224931178575,
+              0.977544756304472,
+              0.880020927270035,
+              0.9516610832017086,
+              0.9441902085107242
+            ],
+            "ego": {
+              "phase": [
+                2.05089521574742,
+                1.3628492922106954,
+                1.8332994191324443
+              ],
+              "amplitude": [
+                3.7306156042232894,
+                0.9573709587074571,
+                0.2948582899189045
+              ],
+              "frequency": [
+                0.4445896874883076,
+                0.37571784831037847,
+                0.3920791287686925
+              ],
+              "speed_mps": 2.603910836842403
+            },
+            "bounds": [
+              [
+                -48.0,
+                120.0
+              ],
+              [
+                -4.0,
+                128.0
+              ]
+            ]
+          },
+          "activation_radius_m": 18.0
+        },
+        "activation_context": null,
+        "sample_hz": 30,
+        "activation_step": 2791,
+        "minimum_clearance_m": 6.929189701391824,
+        "navigation_minimum_clearance_m": 6.929189701391824,
+        "encounter_samples": 0,
+        "interaction_observed": false,
+        "crossing_events": [],
+        "limitations": [
+          "Surface clearance is sampled at control steps; collision outcomes are in report.json.",
+          "Obstacle pose and velocity are used for physics, display and evaluation; planner input remains LiDAR."
+        ]
+      },
+      {
+        "obstacle_id": 6,
+        "protocol": {
+          "position": [
+            -11.987953203780243,
+            146.0,
+            22.5
+          ],
+          "half_extents": [
+            1.2,
+            1.2,
+            22.5
+          ],
+          "x_bounds": [
+            -48.0,
+            -4.0
+          ],
+          "speed_mps": 2.296653102799586,
+          "activation": "navigation",
+          "motion_profile": {
+            "split": "train",
+            "profile": "reverse_00",
+            "seed": 202610330,
+            "motion_family": "reverse",
+            "initial_xy": [
+              -11.987953203780243,
+              146.0
+            ],
+            "speed_mps": 2.296653102799586,
+            "angle": 0.5330964911337378,
+            "period": 3.4963833673741527,
+            "phase": 4.528857516218775,
+            "turn_rate": -0.49629574919721337,
+            "schedule_angles": [
+              2.3033069899610537,
+              -2.8039121607596176,
+              3.0533127708401473,
+              -1.9723088932446933,
+              -2.5988966268114497,
+              0.6463728280507897,
+              0.6397723457403427,
+              0.7315843148715759
+            ],
+            "schedule_speeds": [
+              0.5126885455048737,
+              0.6164502359746481,
+              0.7066838596188088,
+              0.7725402081468574,
+              0.34491080651959605,
+              0.9424732844420876,
+              0.5631087244615802,
+              0.9243289616586762
+            ],
+            "ego": {
+              "phase": [
+                5.832047042633659,
+                4.664196656645044,
+                1.338824618001833
+              ],
+              "amplitude": [
+                3.4589440385860866,
+                0.7360818076137494,
+                0.3597472165516892
+              ],
+              "frequency": [
+                0.5143832933508901,
+                0.3159206766867927,
+                0.42399636653249756
+              ],
+              "speed_mps": 1.4827648604036714
+            },
+            "bounds": [
+              [
+                -48.0,
+                142.0
+              ],
+              [
+                -4.0,
+                150.0
+              ]
+            ]
+          },
+          "activation_radius_m": 18.0
+        },
+        "activation_context": null,
+        "sample_hz": 30,
+        "activation_step": 5439,
+        "minimum_clearance_m": 2.322107582638549,
+        "navigation_minimum_clearance_m": 2.322107582638549,
+        "encounter_samples": 248,
+        "interaction_observed": true,
+        "crossing_events": [],
+        "limitations": [
+          "Surface clearance is sampled at control steps; collision outcomes are in report.json.",
+          "Obstacle pose and velocity are used for physics, display and evaluation; planner input remains LiDAR."
+        ]
+      },
+      {
+        "obstacle_id": 7,
+        "protocol": {
+          "position": [
+            -11.809101828093722,
+            168.0,
+            22.5
+          ],
+          "half_extents": [
+            1.2,
+            1.2,
+            22.5
+          ],
+          "x_bounds": [
+            -48.0,
+            -4.0
+          ],
+          "speed_mps": 1.127111584225741,
+          "activation": "navigation",
+          "motion_profile": {
+            "split": "train",
+            "profile": "curve_00",
+            "seed": 202610340,
+            "motion_family": "curve",
+            "initial_xy": [
+              -11.809101828093722,
+              168.0
+            ],
+            "speed_mps": 1.127111584225741,
+            "angle": -0.5626104190073633,
+            "period": 5.055556512538812,
+            "phase": 0.5376506981546051,
+            "turn_rate": 0.6076800758277268,
+            "schedule_angles": [
+              -1.6322396830178685,
+              -0.8590521284163055,
+              2.468828641634806,
+              -0.6050563526961495,
+              2.8128471975718465,
+              1.9311322234536492,
+              2.3321855543048593,
+              1.8092667620375484
+            ],
+            "schedule_speeds": [
+              0.628563782417968,
+              0.9146079522766581,
+              0.9516107472925817,
+              0.4903082567453312,
+              0.44291509420526326,
+              0.7781131721195542,
+              0.37149816952337883,
+              0.769114876481639
+            ],
+            "ego": {
+              "phase": [
+                4.841284132590215,
+                0.07500929055463339,
+                4.486787232877191
+              ],
+              "amplitude": [
+                4.941507225057102,
+                0.5218262824422991,
+                0.6583319760911247
+              ],
+              "frequency": [
+                0.3582397553787858,
+                0.24537185552743587,
+                0.2792554106998931
+              ],
+              "speed_mps": 3.710126895861809
+            },
+            "bounds": [
+              [
+                -48.0,
+                164.0
+              ],
+              [
+                -4.0,
+                172.0
+              ]
+            ]
+          },
+          "activation_radius_m": 18.0
+        },
+        "activation_context": null,
+        "sample_hz": 30,
+        "activation_step": 5905,
+        "minimum_clearance_m": 5.593783193486887,
+        "navigation_minimum_clearance_m": 5.593783193486887,
+        "encounter_samples": 48,
+        "interaction_observed": true,
+        "crossing_events": [],
+        "limitations": [
+          "Surface clearance is sampled at control steps; collision outcomes are in report.json.",
+          "Obstacle pose and velocity are used for physics, display and evaluation; planner input remains LiDAR."
+        ]
+      },
+      {
+        "obstacle_id": 8,
+        "protocol": {
+          "position": [
+            -11.82628835283255,
+            190.0,
+            22.5
+          ],
+          "half_extents": [
+            1.2,
+            1.2,
+            22.5
+          ],
+          "x_bounds": [
+            -48.0,
+            -4.0
+          ],
+          "speed_mps": 0.7082402555022107,
+          "activation": "navigation",
+          "motion_profile": {
+            "split": "train",
+            "profile": "irregular_01",
+            "seed": 202610351,
+            "motion_family": "irregular",
+            "initial_xy": [
+              -11.82628835283255,
+              190.0
+            ],
+            "speed_mps": 0.7082402555022107,
+            "angle": 1.5165161627431087,
+            "period": 4.329146778625292,
+            "phase": 4.15695199834104,
+            "turn_rate": 0.5032706540727673,
+            "schedule_angles": [
+              -0.10463044540028492,
+              2.804008242384419,
+              0.6628891509723347,
+              0.9697114135259025,
+              -0.9289985225330171,
+              -0.2790991446078279,
+              0.6294960307566336,
+              -1.8125809194372409
+            ],
+            "schedule_speeds": [
+              0.44591224615064695,
+              0.5666210274911346,
+              0.4374891749416115,
+              0.3196687479918917,
+              0.9208920625823397,
+              0.7736947819869663,
+              0.40893402083643465,
+              0.4605585571575109
+            ],
+            "ego": {
+              "phase": [
+                5.18932148447674,
+                3.716000936299132,
+                1.7853799059694269
+              ],
+              "amplitude": [
+                4.8518989824837035,
+                0.8423463347581394,
+                0.20270701044175335
+              ],
+              "frequency": [
+                0.3833739594693368,
+                0.23480335272712596,
+                0.24440340747227066
+              ],
+              "speed_mps": 1.2401296516219849
+            },
+            "bounds": [
+              [
+                -48.0,
+                186.0
+              ],
+              [
+                -4.0,
+                194.0
+              ]
+            ]
+          },
+          "activation_radius_m": 18.0
+        },
+        "activation_context": null,
+        "sample_hz": 30,
+        "activation_step": 6158,
+        "minimum_clearance_m": 1.4050536770060602,
+        "navigation_minimum_clearance_m": 1.4050536770060602,
+        "encounter_samples": 182,
+        "interaction_observed": true,
+        "crossing_events": [],
+        "limitations": [
+          "Surface clearance is sampled at control steps; collision outcomes are in report.json.",
+          "Obstacle pose and velocity are used for physics, display and evaluation; planner input remains LiDAR."
+        ]
+      }
+    ]
+  },
+  "simulation_seconds": 361.03333333333336,
+  "path_length_m": 742.3494968065219,
+  "latency_samples": 1537,
+  "latency_mean_ms": 176.38759387059594,
+  "latency_definition": "Mean observation-to-command wall time on navigation cycles that execute a planner decision; physics stepping excluded."
+}
