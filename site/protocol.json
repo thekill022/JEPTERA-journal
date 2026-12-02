@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "scenes": [
+    "extended"
+  ],
+  "seeds": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033,
+    2034,
+    2035,
+    2036,
+    2037,
+    2038,
+    2039,
+    2040,
+    2041,
+    2042,
+    2043,
+    2044,
+    2045,
+    2046,
+    2047,
+    2048,
+    2049
+  ],
+  "arms": [
+    "mpc_pid_safety",
+    "jepa_mpc_pid_safety"
+  ],
+  "max_steps": 12000,
+  "config": {
+    "schema_version": 1,
+    "robot": {
+      "radius_m": 0.15,
+      "safety_margin_m": 0.1
+    },
+    "limits": {
+      "max_speed_mps": 5.0,
+      "max_vertical_speed_mps": 1.0,
+      "max_acceleration_mps2": 2.0,
+      "min_z_m": 0.05,
+      "max_z_m": 40.0
+    },
+    "control": {
+      "frequency_hz": 30,
+      "solver_budget_s": 0.2,
+      "velocity_response_rate_per_s": [
+        7.407407407407407,
+        7.407407407407407,
+        18.51851851851852
+      ]
+    },
+    "velocity": {
+      "input": {
+        "frame": "world",
+        "axes": [
+          "x",
+          "y",
+          "z"
+        ],
+        "scale_to_mps": 1.0
+      },
+      "output": {
+        "frame": "world",
+        "axes": [
+          "x",
+          "y",
+          "z"
+        ],
+        "scale_to_mps": 1.0,
+        "encoding": "direction_speed"
+      }
+    },
+    "goal": {
+      "position_tolerance_m": 0.5,
+      "speed_tolerance_mps": 0.5
+    }
+  },
+  "identity": {
+    "python": "3.12.14 (main, Sep  3 2026, 03:46:19) [Clang 21.1.8 ]",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "packages": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "torch": "2.14.0",
+      "pybullet": "3.2.7",
+      "gymnasium": "1.3.0",
+      "gym-pybullet-drones": "2.2.0"
+    },
+    "sources": {
+      "backends/gazebo_ros.py": "5565752821f927c0968d10777192a08e4423e29e22ff652c1ec6be972dd97b2f",
+      "backends/mujoco_drones.py": "4372660418509fd1c9354538729cc43b480877f8347042038e5b6c4e6e4f8f10",
+      "gym/__init__.py": "26108f638f05fdef19aa3f3d97bf02091e856bbd1035d88930f14d0213dc8dd4",
+      "gym/ablation.py": "43fd65e23759ddc58a0af32565242131eb691f8fcf1344aea7c3e4871b0af270",
+      "gym/conditions.py": "578864fe27add371c5397c9b964296bc967d5a61fd099da50ff049edc94ecaf3",
+      "gym/crossing.py": "d4796f2bfe4579c3fdbccce9253db0d1e74206181b59176456902bc15cd86a1a",
+      "gym/dynamic.py": "bfd5c559a61ceccbc6a782f4bfbcffb0cfcef8f89b6d88cb1685d2739ccfb5df",
+      "gym/environment.py": "68dd5ed273a69daec072afd1ae75390e79640a84119f36c968388fdfdcca545f",
+      "gym/ground_mission.py": "dc54c9e52939ba8910e015097fde8bce2009beedf2dd91412403d4c1b588d6d9",
+      "gym/render.py": "b15eebc7c37ecaac2e56df4325c7d9f1a310c6715629f7649d3cc41e5a15c122",
+      "gym/run.py": "bf702e8875eaa0b073509db2996daa7ef414207cdd0bc84d5fad9aa36a54c3ce",
+      "gym/scenes.py": "e74b8309ef674e76c046b8e95499985ae516d842d78b72b91beaf2fa0bd52598",
+      "gym/test_ablation.py": "bd46c09c8f46d55b0bb0d4bb5730e03573eac29688094ac64675655590edac15",
+      "models/context.py": "55ad936a4debeb8156ab888ba6e280f30ebb03237a66f53d1f85ab2635237cce",
+      "models/inference.py": "34ab8bc77fa25d8d586f978200b9b8a7b788059b4435f40da62bb122b36cc991",
+      "models/voxel_context.py": "a554c84686cfb82dc2b7089c870aba8b4ca176abf6d23aae04c5c658103a1a7b",
+      "models/voxel_jepa.py": "f2905cff16528c01e26b0652d490c91fcc5ab73939b80f4285372e222955d0b7",
+      "planners/adaptive_joint_mpc.py": "ca76edd6e2fd97a6202091988a7726893e15f25a686ce3ad20abb708d23423e6",
+      "planners/comparison_control.py": "08877837898e7f1e26f34781d5d49ed447b5445d3866cf30f3ec483998604b46",
+      "planners/emergency_clearance.py": "e82a661a94a0e8bdcbe43114958672288cf906dcae506ee18e927d0278c0200f",
+      "planners/forecast_geometry.py": "9cc68f56371c022c1bf7b676a4b45d5fe5d0e5b01eaef2ab28dba7334ce5a9d3",
+      "planners/hierarchical_voxel.py": "4e880325525a4a53bbd41fb8a3f1b7f7a11881a7ad5f4a54b45a661ce71af5dc",
+      "planners/jepa_control.py": "484eb54cf17922c71f70d14da2b195027be89f3b8abd311a224a959a90c4fd01",
+      "planners/jepa_mpc.py": "f14f25fa726bf70aaeb7d6dc0cb520a6d0d88006184c0cd83e34ad6f0305a0ef",
+      "planners/joint_path_mpc.py": "58073d282ce49749683bc91b894901b95dee685b0622f06fcca556cff04bf350",
+      "planners/lidar_motion.py": "f84daabd39f515c5ca5d83edd24a6b0716061772b89007ceba8e056345d98ff1",
+      "planners/navigation_config.py": "207ea7455bd035497a90242286b48c4f460c25d149a8114225196dead0cc8f13",
+      "planners/obstacle_map.py": "674fa2a7d9680b269002af8ed31ffb4c82528c6e9f7e5a1d40e5b346b3c28c0e",
+      "planners/trajectory_judges.py": "d20fb60db6b36a00a2abf982faa987fb338dc9d269ff59a37810147fd763cfd3",
+      "planners/voxel_dwa.py": "18a189bd6c18c833549c6326f70ca35d2c636b83b65b05e7aa1f6b634748b1cb",
+      "scripts/check_comparison_control.py": "21e38d75f889a75fa8587d8574e1a96925e3fe472c9326408c9eaf0e52c21045",
+      "scripts/check_hierarchical.py": "ca4a43cc94afad66018d2093081dc991c76b5e7d381120432c714a471da2374d",
+      "scripts/check_joint_path_mpc.py": "a10d993f9106961f4e4c45580d63bb9f13d8e101aff3d30e740e2809585551e3",
+      "scripts/check_navigation_config.py": "eb56413e6094a2c110b6ff76e54bb00b210253a08a50f117d8a82756ccbe6ff6",
+      "scripts/check_trajectory_judges.py": "e5a0fc8d3a193d232c1cbda6fa873e0083b03ad778b547b9f4234aff176c50c4",
+      "scripts/render_mujoco_run.py": "8fa914bbc95c74e5599433543273372ac6db7fabe94742a4cbc2f71945894d0d",
+      "scripts/run_gazebo_navigation.py": "6fc8d16193852ac6f2ca691ccdc16b2cc994e8308f5edeb66eb92a9d38703d3d",
+      "scripts/run_mujoco_navigation.py": "a8bb28ebdef0f6050fdf50741ac23d62630a56c7d207abb2c85acb8a47b06276"
+    },
+    "artifacts": {
+      "actual_model": "af178e9c450f182aaf585a6b6559d80b9a590b37a537fa31f118c8ac9bf64543",
+      "zero_model": "61ff337cd38bda3b6601e773809150c6f60de1fe4df73edeb0a3d9d7d2f0d0dc",
+      "readout": "869300903c1d885fd5fa635dca566d3d51b7a208d0e0e2ab572798e0ab43d3bf"
+    }
+  },
+  "journal_runtime": {
+    "gym_pybullet_drones_commit": "e712698a05a80728b06572819dcf044596707754",
+    "gym_archive_sha256": "a82f7e5fb86ccfcc6f338e4d549a7a40fb82e19c0fbb8dd403db05bf7122c588",
+    "runtime_bundle_sha256": "c5f90e145293a2d96a72eb3e04fa5726f0fc6cfc4e02c8c0614bae854c3b7031",
+    "setuptools_overlay": "80.9.0",
+    "experiment_script_sha256": "188c36951a4ea3f350254972a87bf2973733ae14534890557c0e82d6b9f1c40e",
+    "preflight": "two 950-step runs reached navigation; both step_limit, zero runtime errors; not included in 100-run results"
+  },
+  "journal_script_sha256": "188c36951a4ea3f350254972a87bf2973733ae14534890557c0e82d6b9f1c40e"
+}

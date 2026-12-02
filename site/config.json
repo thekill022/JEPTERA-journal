@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "robot": {
+    "radius_m": 0.15,
+    "safety_margin_m": 0.1
+  },
+  "limits": {
+    "max_speed_mps": 5.0,
+    "max_vertical_speed_mps": 1.0,
+    "max_acceleration_mps2": 2.0,
+    "min_z_m": 0.05,
+    "max_z_m": 40.0
+  },
+  "control": {
+    "frequency_hz": 30,
+    "solver_budget_s": 0.2,
+    "velocity_response_rate_per_s": [
+      7.407407407407407,
+      7.407407407407407,
+      18.51851851851852
+    ]
+  },
+  "velocity": {
+    "input": {
+      "frame": "world",
+      "axes": [
+        "x",
+        "y",
+        "z"
+      ],
+      "scale_to_mps": 1.0
+    },
+    "output": {
+      "frame": "world",
+      "axes": [
+        "x",
+        "y",
+        "z"
+      ],
+      "scale_to_mps": 1.0,
+      "encoding": "direction_speed"
+    }
+  },
+  "goal": {
+    "position_tolerance_m": 0.5,
+    "speed_tolerance_mps": 0.5
+  }
+}

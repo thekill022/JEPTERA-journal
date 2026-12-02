@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JEPTERA · Extended gym journal baseline</title>
+<style>
+:root{--ink:#183438;--muted:#596d70;--line:#cbd9d7;--teal:#087c70;--rust:#a64a32;--paper:#f6f5ef}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,serif}a{color:var(--teal);text-underline-offset:4px}header,main,footer{max-width:1220px;margin:auto;padding:28px 36px}nav{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:18px;font:14px/1.5 "Trebuchet MS",sans-serif;letter-spacing:.04em}h1{font-size:clamp(36px,6vw,76px);line-height:1.04;max-width:950px;font-weight:400;letter-spacing:-.04em;margin:50px 0 22px}h2{font-size:31px;line-height:1.2;font-weight:400;margin:0 0 18px}h3{font-size:22px;font-weight:400}p{max-width:850px}.eyebrow,label,button,select,small,th,.status,.metric{font-family:"Trebuchet MS",sans-serif}.eyebrow{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--teal)}.lead{font-size:21px;max-width:790px}.banner{border-top:2px solid var(--teal);border-bottom:1px solid var(--line);padding:18px 0;display:flex;justify-content:space-between;gap:20px}.status{font-size:14px}progress{width:100%;height:7px;accent-color:var(--teal)}section{padding:40px 0;border-bottom:1px solid var(--line)}.results{display:grid;grid-template-columns:1fr 1fr;gap:60px}.metric{font-size:60px;line-height:1.2;letter-spacing:-.04em;color:var(--teal)}.subtle{color:var(--muted);font-size:15px}.result{padding:10px 0 24px}.bar{height:7px;background:#dfe6df;margin:18px 0}.bar span{display:block;height:100%;background:var(--teal)}table{border-collapse:collapse;width:100%;font-size:15px}th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.05em;border-bottom:2px solid var(--line)}td,th{padding:12px 10px;vertical-align:top}td{border-bottom:1px solid var(--line)}.scroll{overflow:auto}.filters{display:flex;flex-wrap:wrap;gap:18px;margin:24px 0}select,button{font-size:16px;padding:10px 12px;border:1px solid #91aaa5;border-radius:0;background:white;color:var(--ink)}button{cursor:pointer}button:hover{background:#e4eeea}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #cb7d40;outline-offset:3px}.player{display:grid;grid-template-columns:1.7fr 1fr;gap:35px;align-items:start}video{width:100%;aspect-ratio:16/9;background:#fff}.placeholder{border:1px solid var(--line);background:white;aspect-ratio:16/9;display:grid;place-items:center;padding:30px;text-align:center}.protocol{display:grid;grid-template-columns:1fr 1fr;gap:40px}code,pre{font-family:Consolas,monospace;font-size:14px}pre{overflow:auto;padding:18px;background:#e9eee7}.outcome-landed{color:var(--teal)}.outcome-collision,.error{color:var(--rust)}footer{font-size:14px;color:var(--muted)}[hidden]{display:none!important}@media(max-width:700px){header,main,footer{padding:22px}.results,.protocol,.player{grid-template-columns:1fr;gap:15px}.banner{display:block}h1{margin-top:35px}.metric{font-size:49px}td,th{padding:9px 7px}}
+</style></head><body>
+<header><nav><strong>JEPTERA / JOURNAL EXPERIMENTS</strong><a href="#protocol">Protocol & reproduction</a></nav>
+<p class="eyebrow" style="margin-top:36px">Baseline before JEPA improvements · Experiment 01</p>
+<h1>Two planners.<br>Fifty paired conditions.</h1>
+<p class="lead">A new comparison of MPC–PID + safety and JEPA–MPC–PID + safety in the Extended gym. Both controllers face the same fifty seeds.</p>
+<div class="banner"><span id="progress-text">Loading experiment status…</span><span class="status" id="phase">Awaiting data</span></div><progress id="progress" max="100" value="0" aria-label="Completed runs"></progress>
+<p class="subtle">Separate journal evidence. This website does not revise or replace the IEEE IV 2027 results.</p></header>
+<main><section aria-labelledby="results-title"><p class="eyebrow">Observed outcomes</p><h2 id="results-title">Navigation success</h2>
+<p id="completion-note" class="subtle">Rates are provisional until all 100 runs finish. No historical results are substituted for new measurements.</p><div id="results" class="results"></div>
+<p class="subtle">Success = landing at the goal without collision. Rate denominator = completed runs, including collision, truncation, and step-limit outcomes. Infrastructure errors, interrupted runs, and pending jobs are listed separately.</p>
+<h3>Paired comparison</h3><p id="paired">No completed pairs yet.</p><p class="subtle">The paired test compares success/failure for matching seeds. Confidence intervals are 95% Wilson intervals for each success rate. A result from a partial batch is not a final conclusion.</p></section>
+<section><p class="eyebrow">Recorded flight evidence</p><h2>Trajectory replay</h2><p>Choose any seed and controller. Replays use the saved drone and obstacle poses, with a visible quadcopter and white background. Successful and failed completed runs are included.</p>
+<div class="filters"><label>Seed <select id="seed"></select></label><label>Controller <select id="arm"><option value="mpc_pid_safety">MPC–PID + safety</option><option value="jepa_mpc_pid_safety">JEPA–MPC–PID + safety</option></select></label></div>
+<div class="player"><div><video id="video" controls playsinline preload="metadata" hidden></video><div class="placeholder" id="placeholder">This run has no rendered replay yet.</div></div><div><h3 id="run-title">Run details</h3><p id="run-details"></p><a id="report" hidden>Download run report</a><p class="subtle">8× simulation-time playback at 20 fps. The drone illustration is enlarged to a 2 m rotor span for visibility; its recorded pose and obstacle geometry remain unchanged. These are recorded-pose replays, not onboard video.</p></div></div></section>
+<section><h2>All 100 scheduled runs</h2><div class="filters"><label>Outcome <select id="outcome"><option value="">All outcomes</option><option>landed</option><option>collision</option><option>step_limit</option><option>truncated</option><option>error</option><option>interrupted</option><option>running</option><option>pending</option></select></label><a href="runs.csv">Download CSV</a></div>
+<div class="scroll"><table><thead><tr><th>Seed</th><th>Controller</th><th>Outcome</th><th>Sim. time</th><th>Path</th><th>Planner latency</th><th>Evidence</th></tr></thead><tbody id="runs"></tbody></table></div></section>
+<section id="protocol"><p class="eyebrow">Reproducible protocol</p><h2>What stays fixed</h2><div class="protocol"><div><p><strong>Scene:</strong> Extended gym (<code>training_gym</code>), including takeoff, navigation, and landing.</p><p><strong>Paired seeds:</strong> 2000–2049. These vary obstacle initial positions, speeds, and motion-profile phases/periods within the existing scene generator. The map layout stays fixed. Both arms share a condition digest for each seed.</p><p><strong>Controllers:</strong> nominal MPC–PID + safety and JEPA–MPC–PID + safety. Both retain the same additional safety layer. The learned model and readout are frozen before this experiment.</p></div><div><p><strong>Limits:</strong> 12,000 controller steps = 400 simulation seconds per run; 30 Hz control; 0.8 s planning horizon; 0.2 s solver budget. Runs execute sequentially on Gowa.</p><p><strong>Timing:</strong> completion time uses simulation time. Planner latency is the mean observation-to-command wall time on navigation cycles that run a planning decision, excluding physics stepping.</p><p><strong>Failures:</strong> a collision, truncation, or step limit is not a success. Errors and interruptions are retained; there is no automatic seed replacement or result-based rerun.</p></div></div>
+<p><a href="protocol.json">Frozen protocol and source identities</a> · <a href="config.json">Resolved configuration</a> · <a href="https://github.com/thekill022/JEPTERA-journal/blob/main/README.md">Execution guide</a></p>
+<p class="subtle">This experiment estimates performance across randomized conditions in one scene. It does not establish performance on all environments, nor exact reproduction of the historical paper. No real-time guarantee follows from the configured solver budget.</p></section>
+</main><footer><p id="updated">Results are generated from run reports.</p></footer>
+<script>
+'use strict';
+let data;
+const labels={mpc_pid_safety:'MPC–PID + safety',jepa_mpc_pid_safety:'JEPA–MPC–PID + safety'};
+const el=id=>document.getElementById(id);
+const number=(n,d=2)=>n==null?'—':Number(n).toFixed(d);
+const pct=n=>n==null?'Not available':number(100*n,1)+'%';
+function text(tag,value,parent,className){const node=document.createElement(tag);node.textContent=value;if(className)node.className=className;parent.append(node);return node;}
+function link(value,url,parent){const a=text('a',value,parent);a.href=url;return a;}
+function selectRun(){
+ const seed=Number(el('seed').value),arm=el('arm').value;
+ const r=data.runs.find(x=>x.seed===seed&&x.arm===arm);
+ el('run-title').textContent='Seed '+seed+' · '+labels[arm];
+ el('run-details').textContent=r?('Outcome: '+r.status+'. Simulation time: '+number(r.simulation_seconds)+' s. Path length: '+number(r.path_length_m)+' m.'): 'Run not found.';
+ const v=el('video');v.pause();v.removeAttribute('src');v.removeAttribute('poster');
+ v.hidden=!r?.video;el('placeholder').hidden=!!r?.video;
+ if(r?.video){v.src=r.video;if(r.poster)v.poster=r.poster;}v.load();
+ el('report').hidden=!r?.report;if(r?.report)el('report').href=r.report;
+}
+function table(){
+ const body=el('runs');body.replaceChildren();
+ for(const r of data.runs.filter(r=>!el('outcome').value||r.status===el('outcome').value)){
+ const tr=document.createElement('tr');body.append(tr);
+ text('td',r.seed,tr);text('td',labels[r.arm],tr);text('td',r.status,tr,'outcome-'+r.status);
+ text('td',number(r.simulation_seconds)+' s',tr);text('td',number(r.path_length_m)+' m',tr);text('td',number(r.latency_mean_ms)+' ms',tr);
+ const cell=text('td','',tr);
+ if(r.video){const b=text('button','Replay',cell);b.addEventListener('click',()=>{el('seed').value=r.seed;el('arm').value=r.arm;selectRun();el('video').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});});}else text('span','Pending replay',cell,'subtle');
+ }}
+async function load(){
+ try{
+ const response=await fetch('data.json',{cache:'no-store'});if(!response.ok)throw Error('HTTP '+response.status);data=await response.json();
+ el('progress-text').textContent=data.completed+' / 100 completed · '+data.videos+' videos · '+data.error+' errors · '+data.interrupted+' interrupted';
+ el('progress').value=data.completed;el('phase').textContent=data.phase;
+ el('completion-note').textContent=data.completed===100?'All 100 flights have completed. Video production may still be in progress.':'Provisional results. The planned experiment is not complete; missing jobs are not treated as successful or silently discarded.';
+ el('results').replaceChildren();
+ for(const g of data.groups){const group=document.createElement('div');group.className='result';el('results').append(group);text('h3',g.label||labels[g.arm],group);text('div',pct(g.success_rate),group,'metric');text('p',g.landed+' landed / '+g.completed+' completed · '+g.scheduled+' scheduled',group);const bar=text('div','',group,'bar');const fill=text('span','',bar);fill.style.width=(100*(g.success_rate||0))+'%';text('p',g.success_ci95?'95% CI: '+g.success_ci95.map(pct).join(' to '):'95% CI unavailable until runs complete.',group,'subtle');text('p',g.collision+' collisions · '+g.step_limit+' step limits · '+g.truncated+' truncated · '+g.error+' errors',group,'subtle');}
+ const p=data.paired;el('paired').textContent=p.completed_pairs?p.completed_pairs+' completed pairs: '+p.both_success+' both succeeded, '+p.nominal_only+' nominal only, '+p.jepa_only+' JEPA only, '+p.neither_success+' neither succeeded. Exact paired-test p = '+number(p.mcnemar_exact_two_sided_p,4)+'.':'No completed pairs yet.';
+ const selected=el('seed').value;el('seed').replaceChildren();for(let s=2000;s<2050;s++){const o=document.createElement('option');o.value=s;o.textContent=s;el('seed').append(o);}if(selected)el('seed').value=selected;
+ table();selectRun();el('updated').textContent='Last data update: '+(data.updated_at||'Experiment not started')+'. Journal baseline before model improvements.';
+ }catch(error){el('phase').textContent='Data unavailable';el('progress-text').textContent='Could not load experiment data: '+error.message;}}
+el('seed').addEventListener('change',selectRun);el('arm').addEventListener('change',selectRun);el('outcome').addEventListener('change',table);load();
+</script></body></html>
+
