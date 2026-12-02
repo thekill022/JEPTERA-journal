@@ -55,5 +55,16 @@ Seeds vary obstacle initial positions, speeds and motion-profile timing in one f
 
 The website exposes data.json, reports, runs.csv, config.json, protocol.json and every rendered replay. Results remain marked provisional until all flights complete. Missing videos do not appear as completed evidence.
 
-The included GitHub Pages workflow deploys only site/. This repository and website are independent from JEPTERA-preview and the IEEE IV 2027 endpoint.
+GitHub Pages serves the separate journal repository; its root redirects to site/. This repository and website are independent from JEPTERA-preview and the IEEE IV 2027 endpoint.
 
+
+
+## Automatic publishing on Gowa
+
+The experiment runs independently of the SSH connection. A second server process copies generated report assets into a separate publication checkout and pushes updates approximately every five minutes. It stops after the experiment reaches complete, incomplete or interrupted status.
+
+Publication uses a write-enabled deploy key scoped only to this journal repository. The private key stays in the experiment directory on Gowa with mode 600; no personal GitHub token or SSH password is stored in this repository. GitHub host verification uses its published ED25519 host key.
+
+The publication process is implemented in publish_from_server.py. It preserves the website source and only synchronizes generated result files. sync_results.py is an optional manual pull utility for Windows; normal publication does not require the laptop to remain on.
+
+The run identity and pinned source archive are included in site/protocol.json. The initial preflight tests used reduced step limits and remain outside the 100-flight result grid.
