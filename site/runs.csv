@@ -36,9 +36,9 @@ extended,2016,jepa_mpc_pid_safety,ce56626170e205983f70ee55e330d687fe320fa3b3ffc2
 extended,2017,mpc_pid_safety,ba3b092b817c904548b1d85f4d7ab4327a03e0bffd483b2956249f0997aec183,landed,8777,292.56666666666666,557.6421149931497,171.7986613543744,1175,,,reports/2017-mpc_pid_safety.json
 extended,2017,jepa_mpc_pid_safety,ba3b092b817c904548b1d85f4d7ab4327a03e0bffd483b2956249f0997aec183,landed,7970,265.6666666666667,535.4220683977269,205.91724904113298,1032,,,reports/2017-jepa_mpc_pid_safety.json
 extended,2018,mpc_pid_safety,99ad1b5d72ada55bb4100112dfdbea94dfd910a2297049d7bc90a95277ad4e0d,landed,7940,264.6666666666667,535.3986538961424,169.30843205281616,1030,,,reports/2018-mpc_pid_safety.json
-extended,2018,jepa_mpc_pid_safety,,running,,,,,,,,
-extended,2019,mpc_pid_safety,,pending,,,,,,,,
-extended,2019,jepa_mpc_pid_safety,,pending,,,,,,,,
+extended,2018,jepa_mpc_pid_safety,99ad1b5d72ada55bb4100112dfdbea94dfd910a2297049d7bc90a95277ad4e0d,landed,7963,265.43333333333334,541.6446641665884,205.03979531940126,1035,,,reports/2018-jepa_mpc_pid_safety.json
+extended,2019,mpc_pid_safety,b0ceb0f69d666c34247559d47f23b32a0a861a2e99e613e1bef144e4caf20e9c,collision,2406,80.2,143.53020315222554,171.9709851636528,281,,,reports/2019-mpc_pid_safety.json
+extended,2019,jepa_mpc_pid_safety,,running,,,,,,,,
 extended,2020,mpc_pid_safety,,pending,,,,,,,,
 extended,2020,jepa_mpc_pid_safety,,pending,,,,,,,,
 extended,2021,mpc_pid_safety,,pending,,,,,,,,
