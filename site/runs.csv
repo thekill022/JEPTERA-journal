@@ -25,8 +25,8 @@ extended,2011,mpc_pid_safety,267cae8826b6a5ba7a4b1fc123871a09aed5cd0d8c035994fec
 extended,2011,jepa_mpc_pid_safety,267cae8826b6a5ba7a4b1fc123871a09aed5cd0d8c035994fec31b2c4bb986f6,landed,8399,279.96666666666664,542.052593455335,209.61772306136004,1102,,,reports/2011-jepa_mpc_pid_safety.json
 extended,2012,mpc_pid_safety,fe6dfa71dc32261e7b73fc26eb715c5c32b40a5990627893b4e405cbc08caa3c,landed,7918,263.93333333333334,536.3763316740846,168.18362863646266,1036,,,reports/2012-mpc_pid_safety.json
 extended,2012,jepa_mpc_pid_safety,fe6dfa71dc32261e7b73fc26eb715c5c32b40a5990627893b4e405cbc08caa3c,landed,7878,262.6,529.8014871484485,209.96516458014355,1006,,,reports/2012-jepa_mpc_pid_safety.json
-extended,2013,mpc_pid_safety,,running,,,,,,,,
-extended,2013,jepa_mpc_pid_safety,,pending,,,,,,,,
+extended,2013,mpc_pid_safety,adcf5b1b8ad3f0ccfbcb1bcc6e94058f7a5b03cdf1a9bcd1d6ee9012fb139707,landed,7575,252.5,541.8689364622097,166.08212168125408,954,,,reports/2013-mpc_pid_safety.json
+extended,2013,jepa_mpc_pid_safety,,running,,,,,,,,
 extended,2014,mpc_pid_safety,,pending,,,,,,,,
 extended,2014,jepa_mpc_pid_safety,,pending,,,,,,,,
 extended,2015,mpc_pid_safety,,pending,,,,,,,,
