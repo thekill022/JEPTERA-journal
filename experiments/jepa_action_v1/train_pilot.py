@@ -21,8 +21,8 @@ def action_columns(width, context=8, latent=64):
 def encode(root, records, model):
     import torch
     from agentic_uav.models.inference import make_episode, align_voxel_crop
-    splits={'train':[],'validation':[]}
-    physical={'train':[],'validation':[]}
+    splits={split:[] for split in sorted({r['split'] for r in records})}
+    physical={split:[] for split in splits}
     with torch.inference_mode():
         for record in records:
             with np.load(root/record['file'],allow_pickle=False) as z:

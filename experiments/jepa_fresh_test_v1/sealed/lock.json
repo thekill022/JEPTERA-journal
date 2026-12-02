@@ -1,0 +1,372 @@
+{
+  "protocol": {
+    "id": "jepa_fresh_test_v1",
+    "split": "test",
+    "routes": [
+      {
+        "id": "fresh_route_00",
+        "seed": 3100,
+        "start_xy": [
+          -17,
+          13
+        ],
+        "bearing_rad": 0.2,
+        "landmark_offset_m": 22,
+        "contexts": [
+          {
+            "index": 0,
+            "speed_mps": 2.0,
+            "family": "planar",
+            "warmup_yaw_offset_rad": 0.0,
+            "warmup_vz_mps": 0.0
+          },
+          {
+            "index": 1,
+            "speed_mps": 3.5,
+            "family": "combined_vertical",
+            "warmup_yaw_offset_rad": 0.65,
+            "warmup_vz_mps": 0.5
+          },
+          {
+            "index": 2,
+            "speed_mps": 4.5,
+            "family": "planar",
+            "warmup_yaw_offset_rad": -0.65,
+            "warmup_vz_mps": -0.5
+          },
+          {
+            "index": 3,
+            "speed_mps": 2.0,
+            "family": "combined_vertical",
+            "warmup_yaw_offset_rad": 0.35,
+            "warmup_vz_mps": 0.0
+          },
+          {
+            "index": 4,
+            "speed_mps": 3.5,
+            "family": "planar",
+            "warmup_yaw_offset_rad": -0.35,
+            "warmup_vz_mps": 0.6
+          },
+          {
+            "index": 5,
+            "speed_mps": 4.5,
+            "family": "combined_vertical",
+            "warmup_yaw_offset_rad": 0.8,
+            "warmup_vz_mps": -0.6
+          }
+        ]
+      },
+      {
+        "id": "fresh_route_01",
+        "seed": 3101,
+        "start_xy": [
+          -10,
+          8
+        ],
+        "bearing_rad": 0.85,
+        "landmark_offset_m": 24,
+        "contexts": [
+          {
+            "index": 0,
+            "speed_mps": 2.0,
+            "family": "planar",
+            "warmup_yaw_offset_rad": 0.0,
+            "warmup_vz_mps": 0.0
+          },
+          {
+            "index": 1,
+            "speed_mps": 3.5,
+            "family": "combined_vertical",
+            "warmup_yaw_offset_rad": 0.65,
+            "warmup_vz_mps": 0.5
+          },
+          {
+            "index": 2,
+            "speed_mps": 4.5,
+            "family": "planar",
+            "warmup_yaw_offset_rad": -0.65,
+            "warmup_vz_mps": -0.5
+          },
+          {
+            "index": 3,
+            "speed_mps": 2.0,
+            "family": "combined_vertical",
+            "warmup_yaw_offset_rad": 0.35,
+            "warmup_vz_mps": 0.0
+          },
+          {
+            "index": 4,
+            "speed_mps": 3.5,
+            "family": "planar",
+            "warmup_yaw_offset_rad": -0.35,
+            "warmup_vz_mps": 0.6
+          },
+          {
+            "index": 5,
+            "speed_mps": 4.5,
+            "family": "combined_vertical",
+            "warmup_yaw_offset_rad": 0.8,
+            "warmup_vz_mps": -0.6
+          }
+        ]
+      },
+      {
+        "id": "fresh_route_02",
+        "seed": 3102,
+        "start_xy": [
+          -3,
+          3
+        ],
+        "bearing_rad": 1.6,
+        "landmark_offset_m": 26,
+        "contexts": [
+          {
+            "index": 0,
+            "speed_mps": 2.0,
+            "family": "planar",
+            "warmup_yaw_offset_rad": 0.0,
+            "warmup_vz_mps": 0.0
+          },
+          {
+            "index": 1,
+            "speed_mps": 3.5,
+            "family": "combined_vertical",
+            "warmup_yaw_offset_rad": 0.65,
+            "warmup_vz_mps": 0.5
+          },
+          {
+            "index": 2,
+            "speed_mps": 4.5,
+            "family": "planar",
+            "warmup_yaw_offset_rad": -0.65,
+            "warmup_vz_mps": -0.5
+          },
+          {
+            "index": 3,
+            "speed_mps": 2.0,
+            "family": "combined_vertical",
+            "warmup_yaw_offset_rad": 0.35,
+            "warmup_vz_mps": 0.0
+          },
+          {
+            "index": 4,
+            "speed_mps": 3.5,
+            "family": "planar",
+            "warmup_yaw_offset_rad": -0.35,
+            "warmup_vz_mps": 0.6
+          },
+          {
+            "index": 5,
+            "speed_mps": 4.5,
+            "family": "combined_vertical",
+            "warmup_yaw_offset_rad": 0.8,
+            "warmup_vz_mps": -0.6
+          }
+        ]
+      },
+      {
+        "id": "fresh_route_03",
+        "seed": 3103,
+        "start_xy": [
+          4,
+          -2
+        ],
+        "bearing_rad": 2.3,
+        "landmark_offset_m": 28,
+        "contexts": [
+          {
+            "index": 0,
+            "speed_mps": 2.0,
+            "family": "planar",
+            "warmup_yaw_offset_rad": 0.0,
+            "warmup_vz_mps": 0.0
+          },
+          {
+            "index": 1,
+            "speed_mps": 3.5,
+            "family": "combined_vertical",
+            "warmup_yaw_offset_rad": 0.65,
+            "warmup_vz_mps": 0.5
+          },
+          {
+            "index": 2,
+            "speed_mps": 4.5,
+            "family": "planar",
+            "warmup_yaw_offset_rad": -0.65,
+            "warmup_vz_mps": -0.5
+          },
+          {
+            "index": 3,
+            "speed_mps": 2.0,
+            "family": "combined_vertical",
+            "warmup_yaw_offset_rad": 0.35,
+            "warmup_vz_mps": 0.0
+          },
+          {
+            "index": 4,
+            "speed_mps": 3.5,
+            "family": "planar",
+            "warmup_yaw_offset_rad": -0.35,
+            "warmup_vz_mps": 0.6
+          },
+          {
+            "index": 5,
+            "speed_mps": 4.5,
+            "family": "combined_vertical",
+            "warmup_yaw_offset_rad": 0.8,
+            "warmup_vz_mps": -0.6
+          }
+        ]
+      },
+      {
+        "id": "fresh_route_04",
+        "seed": 3104,
+        "start_xy": [
+          11,
+          -7
+        ],
+        "bearing_rad": 3.75,
+        "landmark_offset_m": 30,
+        "contexts": [
+          {
+            "index": 0,
+            "speed_mps": 2.0,
+            "family": "planar",
+            "warmup_yaw_offset_rad": 0.0,
+            "warmup_vz_mps": 0.0
+          },
+          {
+            "index": 1,
+            "speed_mps": 3.5,
+            "family": "combined_vertical",
+            "warmup_yaw_offset_rad": 0.65,
+            "warmup_vz_mps": 0.5
+          },
+          {
+            "index": 2,
+            "speed_mps": 4.5,
+            "family": "planar",
+            "warmup_yaw_offset_rad": -0.65,
+            "warmup_vz_mps": -0.5
+          },
+          {
+            "index": 3,
+            "speed_mps": 2.0,
+            "family": "combined_vertical",
+            "warmup_yaw_offset_rad": 0.35,
+            "warmup_vz_mps": 0.0
+          },
+          {
+            "index": 4,
+            "speed_mps": 3.5,
+            "family": "planar",
+            "warmup_yaw_offset_rad": -0.35,
+            "warmup_vz_mps": 0.6
+          },
+          {
+            "index": 5,
+            "speed_mps": 4.5,
+            "family": "combined_vertical",
+            "warmup_yaw_offset_rad": 0.8,
+            "warmup_vz_mps": -0.6
+          }
+        ]
+      },
+      {
+        "id": "fresh_route_05",
+        "seed": 3105,
+        "start_xy": [
+          18,
+          -12
+        ],
+        "bearing_rad": 5.1,
+        "landmark_offset_m": 32,
+        "contexts": [
+          {
+            "index": 0,
+            "speed_mps": 2.0,
+            "family": "planar",
+            "warmup_yaw_offset_rad": 0.0,
+            "warmup_vz_mps": 0.0
+          },
+          {
+            "index": 1,
+            "speed_mps": 3.5,
+            "family": "combined_vertical",
+            "warmup_yaw_offset_rad": 0.65,
+            "warmup_vz_mps": 0.5
+          },
+          {
+            "index": 2,
+            "speed_mps": 4.5,
+            "family": "planar",
+            "warmup_yaw_offset_rad": -0.65,
+            "warmup_vz_mps": -0.5
+          },
+          {
+            "index": 3,
+            "speed_mps": 2.0,
+            "family": "combined_vertical",
+            "warmup_yaw_offset_rad": 0.35,
+            "warmup_vz_mps": 0.0
+          },
+          {
+            "index": 4,
+            "speed_mps": 3.5,
+            "family": "planar",
+            "warmup_yaw_offset_rad": -0.35,
+            "warmup_vz_mps": 0.6
+          },
+          {
+            "index": 5,
+            "speed_mps": 4.5,
+            "family": "combined_vertical",
+            "warmup_yaw_offset_rad": 0.8,
+            "warmup_vz_mps": -0.6
+          }
+        ]
+      }
+    ],
+    "contexts": 36,
+    "branches": 144,
+    "context_observations": 8,
+    "control_hz": 30,
+    "interval_ticks": 6,
+    "horizon_ticks": 24,
+    "horizon_seconds": 0.8,
+    "checkpoint": "frozen_original_predictor",
+    "candidate": "baseline_stable_readout.npz",
+    "reference": "original_recalibrated_readout.npz",
+    "fit_allowed": false,
+    "selection_allowed": false,
+    "decision": "Descriptive mean and P95 at each horizon; no automatic deployment",
+    "limits": [
+      "Six new scripted static route groups, not dynamic-navigation evaluation.",
+      "Any collided or incomplete context is recorded as an invalid prediction sample and makes the intended test incomplete; no replacement.",
+      "No efficacy claims until all planned contexts and protocol checks finish."
+    ]
+  },
+  "checkpoint_sha256": "af178e9c450f182aaf585a6b6559d80b9a590b37a537fa31f118c8ac9bf64543",
+  "readouts": {
+    "baseline": "869300903c1d885fd5fa635dca566d3d51b7a208d0e0e2ab572798e0ab43d3bf",
+    "stable": "516449de4a07d333ce975e4f3f2e5059eddbaaa8af1adc3fd23d3285e0ceaedf"
+  },
+  "development_groups": [
+    "55330cd85efdd75a669e7b8180a9f3af73260a20962c05104cb8640094cfebd4",
+    "7c7b233237646f83822327ec9ae04ca21a970ff0ed042f6c90ea65a36110f6f3",
+    "cea81a9885c205dd59822e2614e8a13fe4dbeeea0e309662ae870a873792ae3f"
+  ],
+  "collection_started": false,
+  "readouts_frozen_before_collection": true,
+  "source_sha256": {
+    "jepa_fresh_test_v1/check_test.py": "f9fbee874c4470ed770c30ad3f59d20a0d486d956aff7cff1908a3643135f7de",
+    "jepa_fresh_test_v1/collect.py": "9f76ebded6a05fcf76b7dbcd3adf9f5b5c156ad672a0fbbdaf4a8b0102d010e0",
+    "jepa_fresh_test_v1/evaluate.py": "3529e36817c2ee452c8af4a1ffda6d02968770f99d15eccea175b54db2d021f2",
+    "jepa_fresh_test_v1/protocol.py": "0ebc08e0f521c3a7c6380ca924fb0e9618eedc6c2000a8d8192b9c964f216f1f",
+    "jepa_fresh_test_v1/queue_test.py": "96c0aa057f863a5fa5735c1083b8872d6e8a5486265ee34247fd018d966d4dd8",
+    "jepa_action_v1/train_pilot.py": "1263ff7f4bc0e188d25a39c3947da6905ba8a584a161e5f31aaeb71d4525ccc3",
+    "jepa_action_v1/audit_data.py": "611388fc180fe9a7c8f3fc3f46635d1717db2f85f8932a999b3c1232dfa3295f",
+    "jepa_action_v1/calibrate_readouts.py": "4ac19ac8622ae0be94a8b4cbc7b1fc7bd0cfe262b839687f865102f5079ffd28"
+  }
+}
