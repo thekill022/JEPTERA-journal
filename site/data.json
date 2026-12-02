@@ -2,13 +2,13 @@
   "experiment": "extended-paired-50-v1",
   "stage": "journal-baseline-before-jepa-improvements",
   "phase": "simulation",
-  "updated_at": "2026-12-02T20:13:10.970027+00:00",
+  "updated_at": "2026-12-02T20:18:11.484521+00:00",
   "scheduled": 100,
   "completed": 20,
   "error": 0,
   "interrupted": 0,
-  "pending": 80,
-  "running": 0,
+  "pending": 79,
+  "running": 1,
   "videos": 2,
   "batch_returncode": null,
   "video_errors": [],
@@ -24,7 +24,7 @@
       "truncated": 0,
       "error": 0,
       "interrupted": 0,
-      "pending": 40,
+      "pending": 39,
       "success_rate": 0.8,
       "collision_rate": 0.1,
       "completion_mean_s": 278.9291666666667,
@@ -39,7 +39,7 @@
         0.49016247153664183,
         0.9433178485456247
       ],
-      "running": 0
+      "running": 1
     },
     {
       "scene": "extended",
@@ -384,7 +384,7 @@
       "seed": 2010,
       "arm": "mpc_pid_safety",
       "condition_sha256": null,
-      "status": "pending",
+      "status": "running",
       "steps": null,
       "simulation_seconds": null,
       "path_length_m": null,
