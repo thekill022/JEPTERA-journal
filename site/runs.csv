@@ -1,5 +1,5 @@
 scene,seed,arm,condition_sha256,status,steps,simulation_seconds,path_length_m,latency_mean_ms,latency_samples,video,poster,report
-extended,2000,mpc_pid_safety,ab9bf50a375515de899f2e08d8b8aabc3bf287df08f800ffd1b8b89dc727cb79,landed,7405,246.83333333333334,527.4224901722681,168.32584569692304,924,,,reports/2000-mpc_pid_safety.json
+extended,2000,mpc_pid_safety,ab9bf50a375515de899f2e08d8b8aabc3bf287df08f800ffd1b8b89dc727cb79,landed,7405,246.83333333333334,527.4224901722681,168.32584569692304,924,media/2000-mpc_pid_safety.mp4,media/2000-mpc_pid_safety.png,reports/2000-mpc_pid_safety.json
 extended,2000,jepa_mpc_pid_safety,ab9bf50a375515de899f2e08d8b8aabc3bf287df08f800ffd1b8b89dc727cb79,landed,7765,258.8333333333333,548.1926691432681,207.72368933757758,1015,,,reports/2000-jepa_mpc_pid_safety.json
 extended,2001,mpc_pid_safety,,running,,,,,,,,
 extended,2001,jepa_mpc_pid_safety,,pending,,,,,,,,

@@ -2,14 +2,14 @@
   "experiment": "extended-paired-50-v1",
   "stage": "journal-baseline-before-jepa-improvements",
   "phase": "simulation",
-  "updated_at": "2026-12-02T18:06:30.383173+00:00",
+  "updated_at": "2026-12-02T18:11:30.700098+00:00",
   "scheduled": 100,
   "completed": 2,
   "error": 0,
   "interrupted": 0,
   "pending": 97,
   "running": 1,
-  "videos": 0,
+  "videos": 1,
   "batch_returncode": null,
   "video_errors": [],
   "groups": [
@@ -90,8 +90,8 @@
       "path_length_m": 527.4224901722681,
       "latency_mean_ms": 168.32584569692304,
       "latency_samples": 924,
-      "video": null,
-      "poster": null,
+      "video": "media/2000-mpc_pid_safety.mp4",
+      "poster": "media/2000-mpc_pid_safety.png",
       "report": "reports/2000-mpc_pid_safety.json"
     },
     {
