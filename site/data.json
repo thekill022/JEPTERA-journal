@@ -2,14 +2,14 @@
   "experiment": "extended-paired-50-v1",
   "stage": "journal-baseline-before-jepa-improvements",
   "phase": "rendering",
-  "updated_at": "2026-12-03T05:36:33.562647+00:00",
+  "updated_at": "2026-12-03T05:41:38.903834+00:00",
   "scheduled": 100,
   "completed": 100,
   "error": 0,
   "interrupted": 0,
   "pending": 0,
   "running": 0,
-  "videos": 7,
+  "videos": 23,
   "batch_returncode": 0,
   "video_errors": [],
   "groups": [
@@ -195,8 +195,8 @@
       "path_length_m": 548.1487259059633,
       "latency_mean_ms": 207.7451081213418,
       "latency_samples": 1259,
-      "video": null,
-      "poster": null,
+      "video": "media/2003-jepa_mpc_pid_safety.mp4",
+      "poster": "media/2003-jepa_mpc_pid_safety.png",
       "report": "reports/2003-jepa_mpc_pid_safety.json"
     },
     {
@@ -210,8 +210,8 @@
       "path_length_m": 540.5787374938488,
       "latency_mean_ms": 167.3042851831329,
       "latency_samples": 976,
-      "video": null,
-      "poster": null,
+      "video": "media/2004-mpc_pid_safety.mp4",
+      "poster": "media/2004-mpc_pid_safety.png",
       "report": "reports/2004-mpc_pid_safety.json"
     },
     {
@@ -225,8 +225,8 @@
       "path_length_m": 91.25548312043615,
       "latency_mean_ms": 187.85479495404508,
       "latency_samples": 127,
-      "video": null,
-      "poster": null,
+      "video": "media/2004-jepa_mpc_pid_safety.mp4",
+      "poster": "media/2004-jepa_mpc_pid_safety.png",
       "report": "reports/2004-jepa_mpc_pid_safety.json"
     },
     {
@@ -240,8 +240,8 @@
       "path_length_m": 742.3494968065219,
       "latency_mean_ms": 176.38759387059594,
       "latency_samples": 1537,
-      "video": null,
-      "poster": null,
+      "video": "media/2005-mpc_pid_safety.mp4",
+      "poster": "media/2005-mpc_pid_safety.png",
       "report": "reports/2005-mpc_pid_safety.json"
     },
     {
@@ -255,8 +255,8 @@
       "path_length_m": 537.5169961128075,
       "latency_mean_ms": 204.90269839463,
       "latency_samples": 1109,
-      "video": null,
-      "poster": null,
+      "video": "media/2005-jepa_mpc_pid_safety.mp4",
+      "poster": "media/2005-jepa_mpc_pid_safety.png",
       "report": "reports/2005-jepa_mpc_pid_safety.json"
     },
     {
@@ -270,8 +270,8 @@
       "path_length_m": 539.8438797695036,
       "latency_mean_ms": 173.27034471342992,
       "latency_samples": 1099,
-      "video": null,
-      "poster": null,
+      "video": "media/2006-mpc_pid_safety.mp4",
+      "poster": "media/2006-mpc_pid_safety.png",
       "report": "reports/2006-mpc_pid_safety.json"
     },
     {
@@ -285,8 +285,8 @@
       "path_length_m": 533.7180094123777,
       "latency_mean_ms": 204.67102429658652,
       "latency_samples": 1090,
-      "video": null,
-      "poster": null,
+      "video": "media/2006-jepa_mpc_pid_safety.mp4",
+      "poster": "media/2006-jepa_mpc_pid_safety.png",
       "report": "reports/2006-jepa_mpc_pid_safety.json"
     },
     {
@@ -300,8 +300,8 @@
       "path_length_m": 536.0330284040488,
       "latency_mean_ms": 171.9084711203452,
       "latency_samples": 983,
-      "video": null,
-      "poster": null,
+      "video": "media/2007-mpc_pid_safety.mp4",
+      "poster": "media/2007-mpc_pid_safety.png",
       "report": "reports/2007-mpc_pid_safety.json"
     },
     {
@@ -315,8 +315,8 @@
       "path_length_m": 534.6863325820051,
       "latency_mean_ms": 205.49096193967586,
       "latency_samples": 958,
-      "video": null,
-      "poster": null,
+      "video": "media/2007-jepa_mpc_pid_safety.mp4",
+      "poster": "media/2007-jepa_mpc_pid_safety.png",
       "report": "reports/2007-jepa_mpc_pid_safety.json"
     },
     {
@@ -330,8 +330,8 @@
       "path_length_m": 530.5049648563913,
       "latency_mean_ms": 169.89856578372232,
       "latency_samples": 995,
-      "video": null,
-      "poster": null,
+      "video": "media/2008-mpc_pid_safety.mp4",
+      "poster": "media/2008-mpc_pid_safety.png",
       "report": "reports/2008-mpc_pid_safety.json"
     },
     {
@@ -345,8 +345,8 @@
       "path_length_m": 535.2846714553168,
       "latency_mean_ms": 208.1126478646836,
       "latency_samples": 1115,
-      "video": null,
-      "poster": null,
+      "video": "media/2008-jepa_mpc_pid_safety.mp4",
+      "poster": "media/2008-jepa_mpc_pid_safety.png",
       "report": "reports/2008-jepa_mpc_pid_safety.json"
     },
     {
@@ -360,8 +360,8 @@
       "path_length_m": 975.4063860374345,
       "latency_mean_ms": 173.99403133358732,
       "latency_samples": 1827,
-      "video": null,
-      "poster": null,
+      "video": "media/2009-mpc_pid_safety.mp4",
+      "poster": "media/2009-mpc_pid_safety.png",
       "report": "reports/2009-mpc_pid_safety.json"
     },
     {
@@ -375,8 +375,8 @@
       "path_length_m": 287.4162045907194,
       "latency_mean_ms": 220.78574359954314,
       "latency_samples": 721,
-      "video": null,
-      "poster": null,
+      "video": "media/2009-jepa_mpc_pid_safety.mp4",
+      "poster": "media/2009-jepa_mpc_pid_safety.png",
       "report": "reports/2009-jepa_mpc_pid_safety.json"
     },
     {
@@ -390,8 +390,8 @@
       "path_length_m": 543.0099474048689,
       "latency_mean_ms": 164.3243852492197,
       "latency_samples": 1109,
-      "video": null,
-      "poster": null,
+      "video": "media/2010-mpc_pid_safety.mp4",
+      "poster": "media/2010-mpc_pid_safety.png",
       "report": "reports/2010-mpc_pid_safety.json"
     },
     {
@@ -405,8 +405,8 @@
       "path_length_m": 564.7589031277394,
       "latency_mean_ms": 201.76843600307905,
       "latency_samples": 1172,
-      "video": null,
-      "poster": null,
+      "video": "media/2010-jepa_mpc_pid_safety.mp4",
+      "poster": "media/2010-jepa_mpc_pid_safety.png",
       "report": "reports/2010-jepa_mpc_pid_safety.json"
     },
     {
@@ -420,8 +420,8 @@
       "path_length_m": 534.3670795360945,
       "latency_mean_ms": 166.71899417376696,
       "latency_samples": 966,
-      "video": null,
-      "poster": null,
+      "video": "media/2011-mpc_pid_safety.mp4",
+      "poster": "media/2011-mpc_pid_safety.png",
       "report": "reports/2011-mpc_pid_safety.json"
     },
     {
