@@ -1,15 +1,15 @@
 {
   "experiment": "extended-paired-50-v1",
   "stage": "journal-baseline-before-jepa-improvements",
-  "phase": "rendering",
-  "updated_at": "2026-12-03T05:52:35.236193+00:00",
+  "phase": "complete",
+  "updated_at": "2026-12-03T05:56:11.985405+00:00",
   "scheduled": 100,
   "completed": 100,
   "error": 0,
   "interrupted": 0,
   "pending": 0,
   "running": 0,
-  "videos": 58,
+  "videos": 68,
   "batch_returncode": 0,
   "video_errors": [],
   "groups": [
@@ -960,8 +960,8 @@
       "path_length_m": 530.2511276863762,
       "latency_mean_ms": 169.552927668065,
       "latency_samples": 955,
-      "video": null,
-      "poster": null,
+      "video": "media/2029-mpc_pid_safety.mp4",
+      "poster": "media/2029-mpc_pid_safety.png",
       "report": "reports/2029-mpc_pid_safety.json"
     },
     {
@@ -975,8 +975,8 @@
       "path_length_m": 534.5044140106697,
       "latency_mean_ms": 208.16356528266488,
       "latency_samples": 1076,
-      "video": null,
-      "poster": null,
+      "video": "media/2029-jepa_mpc_pid_safety.mp4",
+      "poster": "media/2029-jepa_mpc_pid_safety.png",
       "report": "reports/2029-jepa_mpc_pid_safety.json"
     },
     {
@@ -990,8 +990,8 @@
       "path_length_m": 542.763617834243,
       "latency_mean_ms": 167.08110816213147,
       "latency_samples": 1084,
-      "video": null,
-      "poster": null,
+      "video": "media/2030-mpc_pid_safety.mp4",
+      "poster": "media/2030-mpc_pid_safety.png",
       "report": "reports/2030-mpc_pid_safety.json"
     },
     {
@@ -1005,8 +1005,8 @@
       "path_length_m": 254.6434595779883,
       "latency_mean_ms": 227.3600231383871,
       "latency_samples": 779,
-      "video": null,
-      "poster": null,
+      "video": "media/2030-jepa_mpc_pid_safety.mp4",
+      "poster": "media/2030-jepa_mpc_pid_safety.png",
       "report": "reports/2030-jepa_mpc_pid_safety.json"
     },
     {
@@ -1020,8 +1020,8 @@
       "path_length_m": 597.0481265995109,
       "latency_mean_ms": 175.16322737087887,
       "latency_samples": 1216,
-      "video": null,
-      "poster": null,
+      "video": "media/2031-mpc_pid_safety.mp4",
+      "poster": "media/2031-mpc_pid_safety.png",
       "report": "reports/2031-mpc_pid_safety.json"
     },
     {
@@ -1035,8 +1035,8 @@
       "path_length_m": 560.8388115965364,
       "latency_mean_ms": 212.82485737931293,
       "latency_samples": 1509,
-      "video": null,
-      "poster": null,
+      "video": "media/2031-jepa_mpc_pid_safety.mp4",
+      "poster": "media/2031-jepa_mpc_pid_safety.png",
       "report": "reports/2031-jepa_mpc_pid_safety.json"
     },
     {
@@ -1050,8 +1050,8 @@
       "path_length_m": 549.0802293261717,
       "latency_mean_ms": 167.39013090143732,
       "latency_samples": 1103,
-      "video": null,
-      "poster": null,
+      "video": "media/2032-mpc_pid_safety.mp4",
+      "poster": "media/2032-mpc_pid_safety.png",
       "report": "reports/2032-mpc_pid_safety.json"
     },
     {
@@ -1065,8 +1065,8 @@
       "path_length_m": 533.4466106339144,
       "latency_mean_ms": 209.04177692770702,
       "latency_samples": 987,
-      "video": null,
-      "poster": null,
+      "video": "media/2032-jepa_mpc_pid_safety.mp4",
+      "poster": "media/2032-jepa_mpc_pid_safety.png",
       "report": "reports/2032-jepa_mpc_pid_safety.json"
     },
     {
@@ -1080,8 +1080,8 @@
       "path_length_m": 555.6811371839854,
       "latency_mean_ms": 171.52299642433243,
       "latency_samples": 1049,
-      "video": null,
-      "poster": null,
+      "video": "media/2033-mpc_pid_safety.mp4",
+      "poster": "media/2033-mpc_pid_safety.png",
       "report": "reports/2033-mpc_pid_safety.json"
     },
     {
@@ -1095,8 +1095,8 @@
       "path_length_m": 534.6776025493399,
       "latency_mean_ms": 208.11798713572918,
       "latency_samples": 1054,
-      "video": null,
-      "poster": null,
+      "video": "media/2033-jepa_mpc_pid_safety.mp4",
+      "poster": "media/2033-jepa_mpc_pid_safety.png",
       "report": "reports/2033-jepa_mpc_pid_safety.json"
     },
     {
@@ -1579,5 +1579,7 @@
       "poster": null,
       "report": "reports/2049-jepa_mpc_pid_safety.json"
     }
-  ]
+  ],
+  "video_rendering": "stopped_by_user",
+  "video_note": "Optional rendering cancelled; all flight trajectories and outcomes retained."
 }
